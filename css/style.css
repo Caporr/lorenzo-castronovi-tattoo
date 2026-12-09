@@ -1,0 +1,45 @@
+:root {
+  /* Colori (vedi moodboard, slide 02) */
+  --colore-sfondo: #0B0B0B;
+  --colore-testo: #EDE6DA;
+  --colore-accento: #FF3B30;
+  --colore-secondario: #8A847A;
+  --colore-superficie: #161616;
+
+  /* Caratteri (vedi moodboard, slide 03) */
+  --font-titoli: "Oswald", sans-serif;
+  --font-testo: "Inter", sans-serif;
+  --font-kanji: "Noto Serif JP", serif;
+}
+
+/* Regole base */
+body {
+  margin: 0;
+  background-color: var(--colore-sfondo);
+  color: var(--colore-testo);
+  font-family: var(--font-testo);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-titoli);
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+a {
+  color: var(--colore-accento);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Focus sempre visibile per chi naviga con il tasto Tab */
+:focus-visible {
+  outline: 3px solid var(--colore-testo);
+  outline-offset: 3px;
+}
